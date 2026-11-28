@@ -1,0 +1,6 @@
+{
+  "name": "Congressional Trading Network",
+  "description": "A research tool for journalists investigating stock trades disclosed by members of the U.S. Congress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
